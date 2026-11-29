@@ -148,7 +148,7 @@
    "stop": 59257.41015625,
    "started": "2026-11-29T05:10:51.107814+00:00",
    "day": "2026-11-29",
-   "ext_sent": false
+   "ext_sent": true
   }
  },
  "ETHEREUM": {
